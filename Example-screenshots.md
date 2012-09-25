@@ -6,10 +6,10 @@
 
 ![Example 2](https://raw.github.com/flaming0/software-renderer/master/www/images/example-2.png)
 
-### Example of terrain rendering (60*60 height map)
+### Example of terrain rendering (60*60 height map + kind of dynamic lighting)
 
 ![Terrain](https://raw.github.com/flaming0/software-renderer/master/www/images/terrain-simple.jpg)
 
-### More complex terrain rendering (128*128 height map)
+### More complex terrain rendering (128*128 height map + dynamic point light)
 
 ![Terrain](https://raw.github.com/flaming0/software-renderer/master/www/images/terrain.jpg)
