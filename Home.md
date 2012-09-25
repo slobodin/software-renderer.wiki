@@ -1,4 +1,4 @@
 Welcome to the software-renderer wiki!
 
-* [Screenshots](https://github.com/flaming0/software-renderer/wiki/Example-screenshots)
+* [Screenshots](https://github.com/flaming0/software-renderer/wiki/Screenshots)
 * [Rendering pipeline](https://github.com/flaming0/software-renderer/wiki/Rendering-pipeline)
